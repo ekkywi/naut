@@ -85,6 +85,8 @@ naut/                  # Core HTTP engine, Generics router, & RFC 9457 errors (p
 
 - [x] Project architecture & technical specification
 - [ ] **v0.1.0:** Core Generics router, request validation, middleware, & RFC 9457 error handling
+  - Done: RFC 9457 errors, request `Context`, middleware (`Logger`/`Recover`)
+  - Next: Generics router, request validation, app lifecycle
 - [ ] **v0.2.0:** Auto-OpenAPI 3.1 schema generator & Scalar UI integration
 - [ ] **v0.3.0:** Official opt-in batteries (`database`, `auth`, `telemetry`)
 - [ ] **v0.4.0:** `naut` CLI scaffolding & code generator
